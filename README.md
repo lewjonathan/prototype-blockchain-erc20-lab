@@ -2,6 +2,14 @@
 
 Educational Python and Solidity lab exploring proof-of-work blockchain mechanics, transaction mining, smart contract state, mappings, and ERC-20 token fundamentals.
 
+## Public Repository Note
+
+The files in this repository have been adapted for public portfolio use. They are based on the concepts I practiced during a CQF elective, but course-specific scaffolding, lecture wording, private keys, wallet details, and deployment materials have not been included.
+
+The Python files are simplified standalone versions intended to demonstrate the core mechanics of block construction, hashing, proof-of-work mining, and transaction signature verification.
+
+The Solidity examples are documented through screenshots rather than full source files, so the repository can show the learning progression without publishing course-specific materials.
+
 ## Overview
 
 This repository contains an educational blockchain and smart contract prototype developed as part of my CQF elective learning.
@@ -22,11 +30,9 @@ The repository includes:
 blockchain-smart-contract-lab/
 │
 ├── README.md
-├── blockchain_github.py
-├── main_github.py
+├── blockchain.py
+├── main.py
 └── screenshots/
     ├── python_blockchain_output.png
     ├── minimal_token_contract.png
     └── erc20_prototype_contract.png
-
-Note: The Python files in this repository are a simplified, standalone educational reconstruction written for portfolio purposes. Course-specific scaffolding, lecture wording, private keys, and deployment materials have not been included.

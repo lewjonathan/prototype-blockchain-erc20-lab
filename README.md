@@ -6,39 +6,25 @@ Educational Python and Solidity lab exploring proof-of-work blockchain mechanics
 
 This repository contains an educational blockchain and smart contract prototype developed as part of my CQF elective learning.
 
-The project explores blockchain mechanics from first principles, including local block construction, transaction pooling, proof-of-work mining, nonce search, hash validation, and basic chain linkage. It also includes introductory Solidity smart contract examples covering state variables, mappings, constructors, `msg.sender`, token balances, and an ERC-20-style token using OpenZeppelin.
+The project explores blockchain mechanics from first principles, including local block construction, proof-of-work mining, nonce search, hash validation, basic chain linkage, and transaction signature verification. It also includes screenshots from introductory Solidity smart contract examples developed in Remix, covering mappings, constructors, `msg.sender`, token balances, and an ERC-20-style token using OpenZeppelin.
 
 This is not a production blockchain, token launch, or deployable financial product. The purpose is to demonstrate implementation-level understanding of blockchain infrastructure and smart contract fundamentals.
 
 ## Project Components
 
-The project is divided into two main parts:
+The repository includes:
 
 1. A local prototype blockchain implemented in Python.
-2. Introductory Solidity smart contracts developed and tested in Remix.
+2. A simple Python demo script for running the prototype.
+3. Screenshots documenting Solidity smart contract learning examples in Remix.
 
 ```text
 blockchain-smart-contract-lab/
 │
 ├── README.md
-├── .gitignore
-│
-├── python_blockchain/
-│   ├── main.py
-│   ├── blockchain.py
-│   └── transaction.py
-│
-├── solidity_contracts/
-│   ├── Greeting.sol
-│   ├── SimpleStorage.sol
-│   ├── AddressAgeRegistry.sol
-│   ├── MinimalToken.sol
-│   └── ERC20Prototype.sol
-│
-├── screenshots/
-│   ├── python_blockchain_output.png
-│   ├── minimal_token_contract.png
-│   └── erc20_prototype_contract.png
-│
-└── docs/
-    └── learning_notes.md
+├── blockchain_github.py
+├── main_github.py
+└── screenshots/
+    ├── python_blockchain_output.png
+    ├── minimal_token_contract.png
+    └── erc20_prototype_contract.png

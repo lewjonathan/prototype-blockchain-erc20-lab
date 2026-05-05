@@ -28,3 +28,5 @@ blockchain-smart-contract-lab/
     ├── python_blockchain_output.png
     ├── minimal_token_contract.png
     └── erc20_prototype_contract.png
+
+Note: The Python files in this repository are a simplified, standalone educational reconstruction written for portfolio purposes. Course-specific scaffolding, lecture wording, private keys, and deployment materials have not been included.
